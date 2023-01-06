@@ -1,0 +1,34 @@
+In View Blade
+
+ @foreach ($archives as $archive)
+                                <ul>
+                                    <li><a href="/freelancers?month={{ $archive['month'] }}&year={{ $archive['year'] }}">
+                                        {{ $archive['month'] . ' ' . $archive['year'] }}</a>
+                                    </li>
+                                </ul>
+                                @endforeach
+
+In controller
+
+use Carbon\Carbon
+
+public function index()
+    {
+        $freelancers = Freelancer::latest()->filter();
+        $categories = Category::all();
+        $posts = Post::all();
+
+        if ($month = request('month')) {
+            $freelancers->whereMonth('created_at', Carbon::parse($month)->month);
+        } 
+
+        if ($year = request('year')) {
+            $freelancers->whereYear('created_at', $year);
+        } 
+
+        $freelancers = $freelancers->get();
+
+        $archives = Freelancer::selectRaw('year(created_at) year, monthname(created_at) month, count(*) publised')->groupBy('year', 'month')->orderByRaw('min(created_at) desc')->get()->toArray();
+
+        return view('freelancers.guests', compact('freelancers', 'categories', 'posts', 'archives'));
+    }
