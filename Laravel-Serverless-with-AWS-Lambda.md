@@ -8,9 +8,19 @@
 
 `serverless config credentials --provider aws --key <key> --secret <secret>`
 
+`composer require bref/bref`
+
 ### https://bref.sh/docs/frameworks/laravel.html
 ***
 
+`composer require bref/bref bref/laravel-bridge --update-with-dependencies`
+
+`php artisan vendor:publish --tag=serverless-config`
+
+
+**error:** _serverless : File C:\Users\Ihsan\AppData\Roaming\npm\serverless.ps1 cannot be loaded because running scripts is disabled on this system_
+
+**solution:** https://www.c-sharpcorner.com/article/how-to-fix-ps1-can-not-be-loaded-because-running-scripts-is-disabled-on-this-sys/
 
 
 ## Dokumentasi dan Referensi
