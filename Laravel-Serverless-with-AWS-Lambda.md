@@ -17,6 +17,10 @@
 
 `php artisan vendor:publish --tag=serverless-config`
 
+`serverless plugin install -n serverless-lift`
+
+
+
 
 **error:** _serverless : File C:\Users\Ihsan\AppData\Roaming\npm\serverless.ps1 cannot be loaded because running scripts is disabled on this system_
 
