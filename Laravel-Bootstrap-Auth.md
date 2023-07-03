@@ -6,6 +6,8 @@
 
 `npm install && npm run dev`
 
+`npm run build` (untuk mengekstrak/download asset dari vite)
+
 `php artisan migrate`
 
 `php artisan serve`
