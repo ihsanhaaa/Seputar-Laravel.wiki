@@ -13,3 +13,7 @@ php artisan migrate:rollback
 php artisan cache:clear
 
 php artisan route:cache
+
+php artisan db:seed --class=CreateAdminUserSeeder
+
+php artisan db:seed --class=PermissionTableSeeder
