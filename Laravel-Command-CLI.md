@@ -17,3 +17,7 @@ php artisan route:cache
 php artisan db:seed --class=CreateAdminUserSeeder
 
 php artisan db:seed --class=PermissionTableSeeder
+
+`echo "" > storage/logs/laravel.log` (untuk membersihkan log laravel)
+
+`php artisan make:model Picture -mcr` (untuk membuat migrasi, model, dan controller)
