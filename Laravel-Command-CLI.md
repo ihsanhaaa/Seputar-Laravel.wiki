@@ -21,3 +21,7 @@ php artisan db:seed --class=PermissionTableSeeder
 `echo "" > storage/logs/laravel.log` (untuk membersihkan log laravel)
 
 `php artisan make:model Picture -mcr` (untuk membuat migrasi, model, dan controller)
+
+remove kolom di tabel pada laravel [klik disini](https://www.scratchcode.io/laravel-remove-column-from-table-in-migration/)
+
+menambahkan kolom di tabel pada laravel [klik disini](https://medium.com/dotlocal/tambah-fields-pada-form-registrasi-laravel-226998db1641)
