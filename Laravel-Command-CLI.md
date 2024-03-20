@@ -16,6 +16,8 @@ php artisan route:cache
 
 php artisan db:seed --class=CreateAdminUserSeeder
 
+php artisan vendor:publish --tag=laravel-errors
+
 php artisan db:seed --class=PermissionTableSeeder
 
 `echo "" > storage/logs/laravel.log` (untuk membersihkan log laravel)
