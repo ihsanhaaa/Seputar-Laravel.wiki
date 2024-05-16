@@ -1,0 +1,1 @@
+https://parsinta.com/articles/3-metode-laravel-routing-yang-sering-digunakan-ztwbcp
