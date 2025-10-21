@@ -1,4 +1,4 @@
-
+## Instalasi Laravel Filament:
 
 `composer require filament/filament:"^3.2"`
 
@@ -25,12 +25,12 @@ Filament akan membuat struktur di: app/Filament/Resources/PoinResource.php dan a
 
 
 
-Untuk role spatie permission:
+## Untuk role spatie permission:
 
 `composer require bezhansalleh/filament-shield`
 
 
-Untuk fitur login as:
+## Untuk fitur login as:
 
 `composer require lab404/laravel-impersonate`
 
