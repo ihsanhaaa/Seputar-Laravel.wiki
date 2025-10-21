@@ -35,3 +35,8 @@ Filament akan membuat struktur di: app/Filament/Resources/PoinResource.php dan a
 `composer require lab404/laravel-impersonate`
 
 
+## Install route API:
+
+`php artisan install:api`
+
+
